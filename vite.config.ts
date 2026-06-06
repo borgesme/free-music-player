@@ -4,6 +4,7 @@ import { fileURLToPath, URL } from "node:url";
 import { defineConfig } from "vite";
 
 export default defineConfig({
+  base: "./",
   plugins: [vue(), tailwindcss()],
   resolve: {
     alias: {
@@ -37,4 +38,3 @@ export default defineConfig({
     },
   },
 });
-

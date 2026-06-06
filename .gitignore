@@ -2,7 +2,7 @@ node_modules
 dist
 *.tsbuildinfo
 .codex
-docs
+docs/site-interaction-audit
 ios.25pan.com
 pnpm-lock.yaml
 

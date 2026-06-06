@@ -1,0 +1,1503 @@
+{
+  "createdAt": "2026-06-06T02:18:24.845Z",
+  "results": [
+    {
+      "label": "ref",
+      "screenshot": "artifacts/full-player/ref-full-player.png",
+      "failures": [],
+      "fullPlayer": [
+        {
+          "tag": "DIV",
+          "cls": "full-player",
+          "text": "晴天周杰伦晴天 - 周杰伦 (Jay Chou)词：周杰伦曲：周杰伦编曲：周杰伦制作人：周杰伦合声：周杰伦合声编写：周杰伦吉他：蔡科俊Again贝斯：陈任佑鼓：陈柏州录音助理：刘勇志录音工程：杨瑞代（Alfa Studio）混音工程：杨大纬（杨大纬录音工作室）故事的小黄花从出生那年就飘着童年的荡秋千随记忆一直晃到现在Re So So Si Do Si LaSo La Si Si Si Si La Si La So吹着前奏望着天空我想起花瓣试着掉落为你翘课的那一天花落的那一天教室的那一间我怎么看不见消失的下雨天我好想",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900
+          },
+          "display": "flex",
+          "position": "fixed",
+          "zIndex": "1000"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-bg",
+          "text": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900
+          },
+          "display": "block",
+          "position": "absolute",
+          "zIndex": "0"
+        },
+        {
+          "tag": "CANVAS",
+          "cls": "fp-bg-canvas",
+          "text": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900
+          },
+          "display": "block",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-bg-overlay",
+          "text": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900
+          },
+          "display": "block",
+          "position": "absolute",
+          "zIndex": "1"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-header",
+          "text": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 56
+          },
+          "display": "flex",
+          "position": "relative",
+          "zIndex": "10"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-header-spacer",
+          "text": "",
+          "rect": {
+            "x": 24,
+            "y": 36,
+            "w": 1166,
+            "h": 0
+          },
+          "display": "block",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-type-switch",
+          "text": "",
+          "rect": {
+            "x": 1202,
+            "y": 17,
+            "w": 110,
+            "h": 38
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-type-btn active",
+          "text": "",
+          "rect": {
+            "x": 1205,
+            "y": 20,
+            "w": 32,
+            "h": 32
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-type-btn",
+          "text": "",
+          "rect": {
+            "x": 1241,
+            "y": 20,
+            "w": 32,
+            "h": 32
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-type-btn",
+          "text": "",
+          "rect": {
+            "x": 1277,
+            "y": 20,
+            "w": 32,
+            "h": 32
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-header-btn",
+          "text": "",
+          "rect": {
+            "x": 1324,
+            "y": 16,
+            "w": 40,
+            "h": 40
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-header-btn",
+          "text": "",
+          "rect": {
+            "x": 1376,
+            "y": 16,
+            "w": 40,
+            "h": 40
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-body",
+          "text": "晴天周杰伦晴天 - 周杰伦 (Jay Chou)词：周杰伦曲：周杰伦编曲：周杰伦制作人：周杰伦合声：周杰伦合声编写：周杰伦吉他：蔡科俊Again贝斯：陈任佑鼓：陈柏州录音助理：刘勇志录音工程：杨瑞代（Alfa Studio）混音工程：杨大纬（杨大纬录音工作室）故事的小黄花从出生那年就飘着童年的荡秋千随记忆一直晃到现在Re So So Si Do Si LaSo La Si Si Si Si La Si La So吹着前奏望着天空我想起花瓣试着掉落为你翘课的那一天花落的那一天教室的那一间我怎么看不见消失的下雨天我好想",
+          "rect": {
+            "x": 0,
+            "y": 56,
+            "w": 1440,
+            "h": 844
+          },
+          "display": "flex",
+          "position": "relative",
+          "zIndex": "2"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-cover-side",
+          "text": "晴天周杰伦",
+          "rect": {
+            "x": 60,
+            "y": 76,
+            "w": 640,
+            "h": 724
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-cover-wrap",
+          "text": "晴天周杰伦",
+          "rect": {
+            "x": 220,
+            "y": 228,
+            "w": 320,
+            "h": 420
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "IMG",
+          "cls": "fp-cover-img playing",
+          "text": "",
+          "rect": {
+            "x": 220,
+            "y": 228,
+            "w": 320,
+            "h": 320
+          },
+          "display": "block",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-cover-info",
+          "text": "晴天周杰伦",
+          "rect": {
+            "x": 220,
+            "y": 588,
+            "w": 86,
+            "h": 60
+          },
+          "display": "block",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-cover-name-row",
+          "text": "晴天",
+          "rect": {
+            "x": 220,
+            "y": 588,
+            "w": 86,
+            "h": 32
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "P",
+          "cls": "fp-cover-name",
+          "text": "晴天",
+          "rect": {
+            "x": 220,
+            "y": 589,
+            "w": 44,
+            "h": 31
+          },
+          "display": "flow-root",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-fav-btn",
+          "text": "",
+          "rect": {
+            "x": 274,
+            "y": 588,
+            "w": 32,
+            "h": 32
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-cover-artist-row",
+          "text": "周杰伦",
+          "rect": {
+            "x": 220,
+            "y": 628,
+            "w": 86,
+            "h": 20
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-lyrics-side",
+          "text": "晴天 - 周杰伦 (Jay Chou)词：周杰伦曲：周杰伦编曲：周杰伦制作人：周杰伦合声：周杰伦合声编写：周杰伦吉他：蔡科俊Again贝斯：陈任佑鼓：陈柏州录音助理：刘勇志录音工程：杨瑞代（Alfa Studio）混音工程：杨大纬（杨大纬录音工作室）故事的小黄花从出生那年就飘着童年的荡秋千随记忆一直晃到现在Re So So Si Do Si LaSo La Si Si Si Si La Si La So吹着前奏望着天空我想起花瓣试着掉落为你翘课的那一天花落的那一天教室的那一间我怎么看不见消失的下雨天我好想再淋一遍没",
+          "rect": {
+            "x": 740,
+            "y": 76,
+            "w": 640,
+            "h": 724
+          },
+          "display": "flex",
+          "position": "relative",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-lyrics-container",
+          "text": "晴天 - 周杰伦 (Jay Chou)词：周杰伦曲：周杰伦编曲：周杰伦制作人：周杰伦合声：周杰伦合声编写：周杰伦吉他：蔡科俊Again贝斯：陈任佑鼓：陈柏州录音助理：刘勇志录音工程：杨瑞代（Alfa Studio）混音工程：杨大纬（杨大纬录音工作室）故事的小黄花从出生那年就飘着童年的荡秋千随记忆一直晃到现在Re So So Si Do Si LaSo La Si Si Si Si La Si La So吹着前奏望着天空我想起花瓣试着掉落为你翘课的那一天花落的那一天教室的那一间我怎么看不见消失的下雨天我好想再淋一遍没",
+          "rect": {
+            "x": 740,
+            "y": 76,
+            "w": 640,
+            "h": 724
+          },
+          "display": "block",
+          "position": "relative",
+          "zIndex": "2"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-lyrics-spacer",
+          "text": "",
+          "rect": {
+            "x": 764,
+            "y": -14,
+            "w": 592,
+            "h": 362
+          },
+          "display": "block",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-lyrics-spacer",
+          "text": "",
+          "rect": {
+            "x": 764,
+            "y": 3936,
+            "w": 592,
+            "h": 362
+          },
+          "display": "block",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-lyric-menu",
+          "text": "0",
+          "rect": {
+            "x": 1390,
+            "y": 337,
+            "w": 50,
+            "h": 226
+          },
+          "display": "flex",
+          "position": "fixed",
+          "zIndex": "10"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-menu-icon",
+          "text": "",
+          "rect": {
+            "x": 1396,
+            "y": 337,
+            "w": 38,
+            "h": 38
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-menu-divider",
+          "text": "",
+          "rect": {
+            "x": 1395,
+            "y": 383,
+            "w": 40,
+            "h": 2
+          },
+          "display": "block",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-menu-icon",
+          "text": "",
+          "rect": {
+            "x": 1396,
+            "y": 393,
+            "w": 38,
+            "h": 38
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-offset-time",
+          "text": "0",
+          "rect": {
+            "x": 1395,
+            "y": 439,
+            "w": 40,
+            "h": 22
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-menu-icon",
+          "text": "",
+          "rect": {
+            "x": 1396,
+            "y": 469,
+            "w": 38,
+            "h": 38
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-menu-divider",
+          "text": "",
+          "rect": {
+            "x": 1395,
+            "y": 515,
+            "w": 40,
+            "h": 2
+          },
+          "display": "block",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-menu-icon",
+          "text": "",
+          "rect": {
+            "x": 1396,
+            "y": 525,
+            "w": 38,
+            "h": 38
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-footer",
+          "text": "00:0204:29极高标准较高 128K极高 320K无损 FLAC1",
+          "rect": {
+            "x": 0,
+            "y": 814,
+            "w": 1440,
+            "h": 86
+          },
+          "display": "block",
+          "position": "absolute",
+          "zIndex": "3"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-progress",
+          "text": "00:0204:29",
+          "rect": {
+            "x": 40,
+            "y": 814,
+            "w": 1360,
+            "h": 16
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "SPAN",
+          "cls": "fp-time",
+          "text": "00:02",
+          "rect": {
+            "x": 40,
+            "y": 814,
+            "w": 40,
+            "h": 16
+          },
+          "display": "block",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-progress-bar",
+          "text": "",
+          "rect": {
+            "x": 88,
+            "y": 820,
+            "w": 1264,
+            "h": 4
+          },
+          "display": "block",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-progress-fill",
+          "text": "",
+          "rect": {
+            "x": 88,
+            "y": 820,
+            "w": 12,
+            "h": 4
+          },
+          "display": "block",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "SPAN",
+          "cls": "fp-time",
+          "text": "04:29",
+          "rect": {
+            "x": 1360,
+            "y": 814,
+            "w": 40,
+            "h": 16
+          },
+          "display": "block",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-controls",
+          "text": "极高标准较高 128K极高 320K无损 FLAC1",
+          "rect": {
+            "x": 40,
+            "y": 838,
+            "w": 1360,
+            "h": 46
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-ctrl-left",
+          "text": "",
+          "rect": {
+            "x": 40,
+            "y": 861,
+            "w": 609,
+            "h": 0
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-ctrl-center",
+          "text": "",
+          "rect": {
+            "x": 649,
+            "y": 838,
+            "w": 142,
+            "h": 46
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-btn",
+          "text": "",
+          "rect": {
+            "x": 649,
+            "y": 843,
+            "w": 36,
+            "h": 36
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-btn fp-play-btn",
+          "text": "",
+          "rect": {
+            "x": 697,
+            "y": 838,
+            "w": 46,
+            "h": 46
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-btn",
+          "text": "",
+          "rect": {
+            "x": 755,
+            "y": 843,
+            "w": 36,
+            "h": 36
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-ctrl-right",
+          "text": "极高标准较高 128K极高 320K无损 FLAC1",
+          "rect": {
+            "x": 791,
+            "y": 843,
+            "w": 609,
+            "h": 36
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-btn",
+          "text": "",
+          "rect": {
+            "x": 1236,
+            "y": 843,
+            "w": 36,
+            "h": 36
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-quality-wrap",
+          "text": "极高标准较高 128K极高 320K无损 FLAC",
+          "rect": {
+            "x": 1278,
+            "y": 849,
+            "w": 38,
+            "h": 24
+          },
+          "display": "block",
+          "position": "relative",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-btn fp-quality-btn active",
+          "text": "极高",
+          "rect": {
+            "x": 1278,
+            "y": 849,
+            "w": 38,
+            "h": 24
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-quality-popup",
+          "text": "标准较高 128K极高 320K无损 FLAC",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "display": "none",
+          "position": "absolute",
+          "zIndex": "100"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-quality-item",
+          "text": "标准",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "display": "block",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-quality-item",
+          "text": "较高 128K",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "display": "block",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-quality-item active",
+          "text": "极高 320K",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "display": "block",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-quality-item",
+          "text": "无损 FLAC",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "display": "block",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-vol-wrap",
+          "text": "",
+          "rect": {
+            "x": 1322,
+            "y": 843,
+            "w": 36,
+            "h": 36
+          },
+          "display": "block",
+          "position": "relative",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-btn",
+          "text": "",
+          "rect": {
+            "x": 1322,
+            "y": 843,
+            "w": 36,
+            "h": 36
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-vol-popup",
+          "text": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "display": "none",
+          "position": "absolute",
+          "zIndex": "100"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-vol-track",
+          "text": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "display": "block",
+          "position": "relative",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-vol-fill",
+          "text": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "display": "block",
+          "position": "absolute",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-vol-dot",
+          "text": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          },
+          "display": "block",
+          "position": "absolute",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-btn fp-playlist-toggle",
+          "text": "1",
+          "rect": {
+            "x": 1364,
+            "y": 843,
+            "w": 36,
+            "h": 36
+          },
+          "display": "flex",
+          "position": "relative",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "SPAN",
+          "cls": "fp-playlist-badge",
+          "text": "1",
+          "rect": {
+            "x": 1388,
+            "y": 839,
+            "w": 18,
+            "h": 18
+          },
+          "display": "block",
+          "position": "absolute",
+          "zIndex": "auto"
+        }
+      ]
+    },
+    {
+      "label": "app",
+      "screenshot": "artifacts/full-player/app-full-player.png",
+      "failures": [],
+      "fullPlayer": [
+        {
+          "tag": "SECTION",
+          "cls": "full-player full-player--cover",
+          "text": "晴天 周杰伦晴天 - 周杰伦 (Jay Chou)词：周杰伦曲：周杰伦编曲：周杰伦制作人：周杰伦合声：周杰伦合声编写：周杰伦吉他：蔡科俊Again贝斯：陈任佑鼓：陈柏州录音助理：刘勇志录音工程：杨瑞代（Alfa Studio）混音工程：杨大纬（杨大纬录音工作室）故事的小黄花从出生那年就飘着童年的荡秋千随记忆一直晃到现在Re So So Si Do Si La So La Si Si Si Si La Si La So 吹着前奏望着天空我想起花瓣试着掉落为你翘课的那一天花落的那一天教室的那一间我怎么看不见消失的下雨天",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900
+          },
+          "display": "flex",
+          "position": "fixed",
+          "zIndex": "1000"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-bg",
+          "text": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900
+          },
+          "display": "block",
+          "position": "absolute",
+          "zIndex": "0"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-bg-canvas",
+          "text": "",
+          "rect": {
+            "x": -58,
+            "y": -36,
+            "w": 1555,
+            "h": 972
+          },
+          "display": "block",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-bg-overlay",
+          "text": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900
+          },
+          "display": "block",
+          "position": "absolute",
+          "zIndex": "1"
+        },
+        {
+          "tag": "HEADER",
+          "cls": "fp-header",
+          "text": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 56
+          },
+          "display": "flex",
+          "position": "relative",
+          "zIndex": "10"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-header-spacer",
+          "text": "",
+          "rect": {
+            "x": 24,
+            "y": 36,
+            "w": 1164,
+            "h": 0
+          },
+          "display": "block",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-type-switch",
+          "text": "",
+          "rect": {
+            "x": 1200,
+            "y": 17,
+            "w": 112,
+            "h": 38
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-type-btn active",
+          "text": "",
+          "rect": {
+            "x": 1204,
+            "y": 20,
+            "w": 32,
+            "h": 32
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-type-btn",
+          "text": "",
+          "rect": {
+            "x": 1240,
+            "y": 20,
+            "w": 32,
+            "h": 32
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-type-btn",
+          "text": "",
+          "rect": {
+            "x": 1276,
+            "y": 20,
+            "w": 32,
+            "h": 32
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-header-btn",
+          "text": "",
+          "rect": {
+            "x": 1324,
+            "y": 16,
+            "w": 40,
+            "h": 40
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-header-btn",
+          "text": "",
+          "rect": {
+            "x": 1376,
+            "y": 16,
+            "w": 40,
+            "h": 40
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "MAIN",
+          "cls": "fp-body",
+          "text": "晴天 周杰伦晴天 - 周杰伦 (Jay Chou)词：周杰伦曲：周杰伦编曲：周杰伦制作人：周杰伦合声：周杰伦合声编写：周杰伦吉他：蔡科俊Again贝斯：陈任佑鼓：陈柏州录音助理：刘勇志录音工程：杨瑞代（Alfa Studio）混音工程：杨大纬（杨大纬录音工作室）故事的小黄花从出生那年就飘着童年的荡秋千随记忆一直晃到现在Re So So Si Do Si La So La Si Si Si Si La Si La So 吹着前奏望着天空我想起花瓣试着掉落为你翘课的那一天花落的那一天教室的那一间我怎么看不见消失的下雨天",
+          "rect": {
+            "x": 0,
+            "y": 56,
+            "w": 1440,
+            "h": 844
+          },
+          "display": "flex",
+          "position": "relative",
+          "zIndex": "2"
+        },
+        {
+          "tag": "SECTION",
+          "cls": "fp-cover-side",
+          "text": "晴天 周杰伦",
+          "rect": {
+            "x": 60,
+            "y": 76,
+            "w": 640,
+            "h": 724
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-cover-wrap",
+          "text": "晴天 周杰伦",
+          "rect": {
+            "x": 180,
+            "y": 222,
+            "w": 320,
+            "h": 400
+          },
+          "display": "flex",
+          "position": "relative",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-cover",
+          "text": "",
+          "rect": {
+            "x": 180,
+            "y": 222,
+            "w": 320,
+            "h": 320
+          },
+          "display": "grid",
+          "position": "relative",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-cover-info",
+          "text": "晴天 周杰伦",
+          "rect": {
+            "x": 180,
+            "y": 562,
+            "w": 76,
+            "h": 60
+          },
+          "display": "block",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "SECTION",
+          "cls": "fp-lyrics-side",
+          "text": "晴天 - 周杰伦 (Jay Chou)词：周杰伦曲：周杰伦编曲：周杰伦制作人：周杰伦合声：周杰伦合声编写：周杰伦吉他：蔡科俊Again贝斯：陈任佑鼓：陈柏州录音助理：刘勇志录音工程：杨瑞代（Alfa Studio）混音工程：杨大纬（杨大纬录音工作室）故事的小黄花从出生那年就飘着童年的荡秋千随记忆一直晃到现在Re So So Si Do Si La So La Si Si Si Si La Si La So 吹着前奏望着天空我想起花瓣试着掉落为你翘课的那一天花落的那一天教室的那一间我怎么看不见消失的下雨天我好想再淋一",
+          "rect": {
+            "x": 722,
+            "y": 66,
+            "w": 640,
+            "h": 724
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-lyrics-container",
+          "text": "晴天 - 周杰伦 (Jay Chou)词：周杰伦曲：周杰伦编曲：周杰伦制作人：周杰伦合声：周杰伦合声编写：周杰伦吉他：蔡科俊Again贝斯：陈任佑鼓：陈柏州录音助理：刘勇志录音工程：杨瑞代（Alfa Studio）混音工程：杨大纬（杨大纬录音工作室）故事的小黄花从出生那年就飘着童年的荡秋千随记忆一直晃到现在Re So So Si Do Si La So La Si Si Si Si La Si La So 吹着前奏望着天空我想起花瓣试着掉落为你翘课的那一天花落的那一天教室的那一间我怎么看不见消失的下雨天我好想再淋一",
+          "rect": {
+            "x": 722,
+            "y": 66,
+            "w": 640,
+            "h": 724
+          },
+          "display": "block",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-lyrics-list",
+          "text": "晴天 - 周杰伦 (Jay Chou)词：周杰伦曲：周杰伦编曲：周杰伦制作人：周杰伦合声：周杰伦合声编写：周杰伦吉他：蔡科俊Again贝斯：陈任佑鼓：陈柏州录音助理：刘勇志录音工程：杨瑞代（Alfa Studio）混音工程：杨大纬（杨大纬录音工作室）故事的小黄花从出生那年就飘着童年的荡秋千随记忆一直晃到现在Re So So Si Do Si La So La Si Si Si Si La Si La So 吹着前奏望着天空我想起花瓣试着掉落为你翘课的那一天花落的那一天教室的那一间我怎么看不见消失的下雨天我好想再淋一",
+          "rect": {
+            "x": 722,
+            "y": 66,
+            "w": 640,
+            "h": 724
+          },
+          "display": "block",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-lyrics-spacer",
+          "text": "",
+          "rect": {
+            "x": 746,
+            "y": 28,
+            "w": 592,
+            "h": 319
+          },
+          "display": "block",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-lyrics-spacer",
+          "text": "",
+          "rect": {
+            "x": 746,
+            "y": 3749,
+            "w": 592,
+            "h": 319
+          },
+          "display": "block",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "ASIDE",
+          "cls": "fp-side-actions",
+          "text": "0",
+          "rect": {
+            "x": 1392,
+            "y": 326,
+            "w": 36,
+            "h": 228
+          },
+          "display": "flex",
+          "position": "absolute",
+          "zIndex": "4"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-btn",
+          "text": "",
+          "rect": {
+            "x": 1392,
+            "y": 337,
+            "w": 36,
+            "h": 36
+          },
+          "display": "flex",
+          "position": "relative",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-btn",
+          "text": "",
+          "rect": {
+            "x": 1392,
+            "y": 383,
+            "w": 36,
+            "h": 36
+          },
+          "display": "flex",
+          "position": "relative",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "SPAN",
+          "cls": "fp-side-count",
+          "text": "0",
+          "rect": {
+            "x": 1392,
+            "y": 429,
+            "w": 36,
+            "h": 22
+          },
+          "display": "grid",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-btn",
+          "text": "",
+          "rect": {
+            "x": 1392,
+            "y": 461,
+            "w": 36,
+            "h": 36
+          },
+          "display": "flex",
+          "position": "relative",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-btn",
+          "text": "",
+          "rect": {
+            "x": 1392,
+            "y": 507,
+            "w": 36,
+            "h": 36
+          },
+          "display": "flex",
+          "position": "relative",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "FOOTER",
+          "cls": "fp-footer",
+          "text": "0:024:29极高1",
+          "rect": {
+            "x": 0,
+            "y": 826,
+            "w": 1440,
+            "h": 74
+          },
+          "display": "block",
+          "position": "absolute",
+          "zIndex": "3"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-progress",
+          "text": "0:024:29",
+          "rect": {
+            "x": 40,
+            "y": 826,
+            "w": 1360,
+            "h": 14
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-progress-bar",
+          "text": "",
+          "rect": {
+            "x": 71,
+            "y": 831,
+            "w": 1297,
+            "h": 4
+          },
+          "display": "block",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "SPAN",
+          "cls": "fp-progress-fill",
+          "text": "",
+          "rect": {
+            "x": 71,
+            "y": 831,
+            "w": 13,
+            "h": 4
+          },
+          "display": "block",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-controls",
+          "text": "极高1",
+          "rect": {
+            "x": 40,
+            "y": 848,
+            "w": 1360,
+            "h": 36
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-controls-left",
+          "text": "",
+          "rect": {
+            "x": 40,
+            "y": 866,
+            "w": 680,
+            "h": 0
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-controls-center",
+          "text": "",
+          "rect": {
+            "x": 644,
+            "y": 844,
+            "w": 152,
+            "h": 44
+          },
+          "display": "flex",
+          "position": "absolute",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-btn",
+          "text": "",
+          "rect": {
+            "x": 644,
+            "y": 848,
+            "w": 36,
+            "h": 36
+          },
+          "display": "flex",
+          "position": "relative",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-btn fp-play-btn",
+          "text": "",
+          "rect": {
+            "x": 698,
+            "y": 844,
+            "w": 44,
+            "h": 44
+          },
+          "display": "flex",
+          "position": "relative",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-btn",
+          "text": "",
+          "rect": {
+            "x": 760,
+            "y": 848,
+            "w": 36,
+            "h": 36
+          },
+          "display": "flex",
+          "position": "relative",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "DIV",
+          "cls": "fp-controls-right",
+          "text": "极高1",
+          "rect": {
+            "x": 720,
+            "y": 848,
+            "w": 680,
+            "h": 36
+          },
+          "display": "flex",
+          "position": "static",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-btn",
+          "text": "",
+          "rect": {
+            "x": 1236,
+            "y": 848,
+            "w": 36,
+            "h": 36
+          },
+          "display": "flex",
+          "position": "relative",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-btn fp-quality-btn active",
+          "text": "极高",
+          "rect": {
+            "x": 1278,
+            "y": 854,
+            "w": 38,
+            "h": 24
+          },
+          "display": "flex",
+          "position": "relative",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-btn",
+          "text": "",
+          "rect": {
+            "x": 1322,
+            "y": 848,
+            "w": 36,
+            "h": 36
+          },
+          "display": "flex",
+          "position": "relative",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "BUTTON",
+          "cls": "fp-btn fp-playlist-toggle",
+          "text": "1",
+          "rect": {
+            "x": 1364,
+            "y": 848,
+            "w": 36,
+            "h": 36
+          },
+          "display": "flex",
+          "position": "relative",
+          "zIndex": "auto"
+        },
+        {
+          "tag": "SPAN",
+          "cls": "fp-playlist-badge",
+          "text": "1",
+          "rect": {
+            "x": 1388,
+            "y": 844,
+            "w": 18,
+            "h": 18
+          },
+          "display": "block",
+          "position": "absolute",
+          "zIndex": "auto"
+        }
+      ]
+    }
+  ]
+}

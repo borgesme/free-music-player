@@ -1,0 +1,88 @@
+{
+  "createdAt": "2026-06-05T14:22:45.835Z",
+  "refUrl": "https://ios.25pan.com/music",
+  "appUrl": "http://127.0.0.1:5174/",
+  "viewports": [
+    {
+      "name": "1440x900",
+      "width": 1440,
+      "height": 900,
+      "refScreenshot": "artifacts/visual-theme-before/ref-1440x900.png",
+      "appScreenshot": "artifacts/visual-theme-before/app-1440x900.png",
+      "diffScreenshot": "artifacts/visual-theme-before/diff-1440x900.png",
+      "comparedWidth": 1440,
+      "comparedHeight": 900,
+      "diffPixels": 94846,
+      "diffRatio": 7.3184,
+      "styles": {
+        ".fm-sidebar": {
+          "exists": {
+            "ref": true,
+            "app": true
+          },
+          "diff": {}
+        },
+        ".fm-toolbar": {
+          "exists": {
+            "ref": true,
+            "app": true
+          },
+          "diff": {}
+        },
+        ".fm-search-bar": {
+          "exists": {
+            "ref": true,
+            "app": true
+          },
+          "diff": {}
+        },
+        ".music-carousel": {
+          "exists": {
+            "ref": true,
+            "app": true
+          },
+          "diff": {
+            "paddingBottom": {
+              "ref": "16px",
+              "app": "18px"
+            }
+          }
+        },
+        ".playlist-card": {
+          "exists": {
+            "ref": true,
+            "app": true
+          },
+          "diff": {}
+        },
+        ".sl-row": {
+          "exists": {
+            "ref": false,
+            "app": false
+          },
+          "diff": {
+            "missing": true
+          }
+        },
+        ".fm-player-bar": {
+          "exists": {
+            "ref": false,
+            "app": false
+          },
+          "diff": {
+            "missing": true
+          }
+        },
+        ".fm-lyrics-panel": {
+          "exists": {
+            "ref": false,
+            "app": false
+          },
+          "diff": {
+            "missing": true
+          }
+        }
+      }
+    }
+  ]
+}

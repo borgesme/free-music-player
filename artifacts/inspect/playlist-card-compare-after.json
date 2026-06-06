@@ -1,0 +1,273 @@
+{
+  "ref": {
+    "grid": {
+      "tag": "DIV",
+      "cls": "pl-grid",
+      "text": "100.1万英文流行｜好听又治愈的欧美歌曲 诗情画意 126 首 127.6万2026抖音热门歌曲合集【精选】 随阳而安 444 首 36.9万失恋DJ旋律：陪",
+      "rect": {
+        "x": 240,
+        "y": 412,
+        "w": 1176,
+        "h": 763
+      },
+      "padding": "0px 0px 0px 0px",
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px none rgb(245, 245, 247)",
+      "color": "rgb(245, 245, 247)",
+      "opacity": "1",
+      "transform": "none"
+    },
+    "card": {
+      "tag": "DIV",
+      "cls": "playlist-card",
+      "text": "100.1万英文流行｜好听又治愈的欧美歌曲 诗情画意 126 首",
+      "rect": {
+        "x": 240,
+        "y": 412,
+        "w": 183,
+        "h": 239
+      },
+      "padding": "0px 0px 0px 0px",
+      "background": "rgba(255, 255, 255, 0.06)",
+      "border": "1px solid rgba(255, 255, 255, 0.06)",
+      "color": "rgb(245, 245, 247)",
+      "opacity": "1",
+      "transform": "none"
+    },
+    "cover": {
+      "tag": "DIV",
+      "cls": "card-cover",
+      "text": "100.1万",
+      "rect": {
+        "x": 241,
+        "y": 413,
+        "w": 181,
+        "h": 181
+      },
+      "padding": "0px 0px 0px 0px",
+      "background": "rgba(255, 255, 255, 0.06)",
+      "border": "0px none rgb(134, 134, 139)",
+      "color": "rgb(134, 134, 139)",
+      "opacity": "1",
+      "transform": "none"
+    },
+    "fav": {
+      "tag": "BUTTON",
+      "cls": "fav-btn",
+      "text": "",
+      "rect": {
+        "x": 247,
+        "y": 419,
+        "w": 28,
+        "h": 28
+      },
+      "padding": "0px 0px 0px 0px",
+      "background": "rgba(0, 0, 0, 0.4)",
+      "border": "0px none rgb(255, 255, 255)",
+      "color": "rgb(255, 255, 255)",
+      "opacity": "0",
+      "transform": "none"
+    },
+    "copy": {
+      "tag": "BUTTON",
+      "cls": "copy-id-btn",
+      "text": "",
+      "rect": {
+        "x": 249,
+        "y": 566,
+        "w": 28,
+        "h": 28
+      },
+      "padding": "0px 0px 0px 0px",
+      "background": "rgba(255, 255, 255, 0.4)",
+      "border": "0px none rgb(255, 255, 255)",
+      "color": "rgb(255, 255, 255)",
+      "opacity": "0",
+      "transform": "matrix(1, 0, 0, 1, 0, 8)"
+    },
+    "cardPlay": {
+      "tag": "DIV",
+      "cls": "card-play",
+      "text": "",
+      "rect": {
+        "x": 386,
+        "y": 566,
+        "w": 28,
+        "h": 28
+      },
+      "padding": "0px 0px 0px 0px",
+      "background": "rgba(255, 255, 255, 0.4)",
+      "border": "0px none rgb(255, 255, 255)",
+      "color": "rgb(255, 255, 255)",
+      "opacity": "0",
+      "transform": "matrix(1, 0, 0, 1, 0, 8)"
+    },
+    "info": {
+      "tag": "DIV",
+      "cls": "card-info",
+      "text": "诗情画意 126 首",
+      "rect": {
+        "x": 253,
+        "y": 625,
+        "w": 157,
+        "h": 15
+      },
+      "padding": "0px 0px 0px 0px",
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px none rgb(134, 134, 139)",
+      "color": "rgb(134, 134, 139)",
+      "opacity": "1",
+      "transform": "none"
+    },
+    "children": [
+      {
+        "tag": "svg",
+        "cls": "[object SVGAnimatedString]",
+        "text": ""
+      },
+      {
+        "tag": "SPAN",
+        "cls": "card-count",
+        "text": "126 首"
+      }
+    ]
+  },
+  "app": {
+    "grid": {
+      "tag": "SECTION",
+      "cls": "pl-grid",
+      "text": "100.1万英文流行｜好听又治愈的欧美歌曲诗情画意126 首 127.6万2026抖音热门歌曲合集【精选】随阳而安444 首 36.9万失恋DJ旋律：陪你看尽人",
+      "rect": {
+        "x": 240,
+        "y": 412,
+        "w": 1176,
+        "h": 748
+      },
+      "padding": "0px 0px 0px 0px",
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px solid rgb(245, 245, 247)",
+      "color": "rgb(245, 245, 247)",
+      "opacity": "1",
+      "transform": "none"
+    },
+    "card": {
+      "tag": "DIV",
+      "cls": "playlist-card",
+      "text": "100.1万英文流行｜好听又治愈的欧美歌曲诗情画意126 首",
+      "rect": {
+        "x": 240,
+        "y": 412,
+        "w": 183,
+        "h": 239
+      },
+      "padding": "0px 0px 0px 0px",
+      "background": "rgba(255, 255, 255, 0.06)",
+      "border": "1px solid rgba(255, 255, 255, 0.06)",
+      "color": "rgb(245, 245, 247)",
+      "opacity": "1",
+      "transform": "none"
+    },
+    "cover": {
+      "tag": "SPAN",
+      "cls": "card-cover",
+      "text": "100.1万",
+      "rect": {
+        "x": 241,
+        "y": 413,
+        "w": 181,
+        "h": 181
+      },
+      "padding": "0px 0px 0px 0px",
+      "background": "rgba(255, 255, 255, 0.06)",
+      "border": "0px solid rgb(134, 134, 139)",
+      "color": "rgb(134, 134, 139)",
+      "opacity": "1",
+      "transform": "none"
+    },
+    "fav": {
+      "tag": "BUTTON",
+      "cls": "fav-btn",
+      "text": "",
+      "rect": {
+        "x": 247,
+        "y": 419,
+        "w": 28,
+        "h": 28
+      },
+      "padding": "0px 0px 0px 0px",
+      "background": "rgba(0, 0, 0, 0.4)",
+      "border": "0px none rgb(255, 255, 255)",
+      "color": "rgb(255, 255, 255)",
+      "opacity": "0",
+      "transform": "none"
+    },
+    "copy": {
+      "tag": "BUTTON",
+      "cls": "copy-id-btn",
+      "text": "",
+      "rect": {
+        "x": 249,
+        "y": 566,
+        "w": 28,
+        "h": 28
+      },
+      "padding": "0px 0px 0px 0px",
+      "background": "rgba(255, 255, 255, 0.4)",
+      "border": "0px none rgb(255, 255, 255)",
+      "color": "rgb(255, 255, 255)",
+      "opacity": "0",
+      "transform": "matrix(1, 0, 0, 1, 0, 8)"
+    },
+    "cardPlay": {
+      "tag": "SPAN",
+      "cls": "card-play",
+      "text": "",
+      "rect": {
+        "x": 386,
+        "y": 566,
+        "w": 28,
+        "h": 28
+      },
+      "padding": "0px 0px 0px 0px",
+      "background": "rgba(255, 255, 255, 0.4)",
+      "border": "0px none rgb(255, 255, 255)",
+      "color": "rgb(255, 255, 255)",
+      "opacity": "0",
+      "transform": "matrix(1, 0, 0, 1, 0, 8)"
+    },
+    "info": {
+      "tag": "SPAN",
+      "cls": "card-info",
+      "text": "诗情画意126 首",
+      "rect": {
+        "x": 253,
+        "y": 625,
+        "w": 157,
+        "h": 15
+      },
+      "padding": "0px 0px 0px 0px",
+      "background": "rgba(0, 0, 0, 0)",
+      "border": "0px solid rgb(134, 134, 139)",
+      "color": "rgb(134, 134, 139)",
+      "opacity": "1",
+      "transform": "none"
+    },
+    "children": [
+      {
+        "tag": "svg",
+        "cls": "[object SVGAnimatedString]",
+        "text": ""
+      },
+      {
+        "tag": "SPAN",
+        "cls": "",
+        "text": "诗情画意"
+      },
+      {
+        "tag": "SPAN",
+        "cls": "card-count",
+        "text": "126 首"
+      }
+    ]
+  }
+}

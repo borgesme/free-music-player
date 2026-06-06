@@ -1,0 +1,10 @@
+{
+  "createdAt": "2026-06-05T14:51:01.580Z",
+  "refUrl": "https://ios.25pan.com/music",
+  "appUrl": "http://127.0.0.1:5174/",
+  "refScreenshot": "artifacts/player-visual/ref-player.png",
+  "appScreenshot": "artifacts/player-visual/app-player.png",
+  "diffScreenshot": "artifacts/player-visual/diff-player.png",
+  "diffPixels": 3946,
+  "diffRatio": 3.4253
+}

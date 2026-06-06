@@ -1,0 +1,20 @@
+node_modules
+dist
+*.tsbuildinfo
+.codex
+docs
+ios.25pan.com
+pnpm-lock.yaml
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.pnpm-store
+.claude

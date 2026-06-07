@@ -242,6 +242,20 @@
     background: rgba(255,255,255,.08);
   }
 
+  :root[data-theme="light"] .fm-sidebar-overlay {
+    background: rgba(0,0,0,.24);
+  }
+
+  :root[data-theme="light"] .music-app.mobile-sidebar-open .fm-sidebar {
+    background: rgba(255,255,255,.96);
+    box-shadow: 12px 0 30px rgba(0,0,0,.14);
+  }
+
+  :root[data-theme="light"] .music-app.mobile-sidebar-open .fm-sidebar-item.active {
+    color: #fff;
+    background: var(--fm-blue);
+  }
+
   .fm-lyrics-panel.floating-lyrics { left: 50%; right: auto; bottom: 116px; width: calc(100vw - 24px); }
   .floating-lyrics .lyric-primary { font-size: 18px; }
   .floating-lyrics .lyric-secondary { font-size: 13px; }

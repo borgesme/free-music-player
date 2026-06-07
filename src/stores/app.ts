@@ -20,6 +20,7 @@ export const useAppStore = defineStore("app", () => {
   const theme = ref<"dark" | "light">(snapshot.theme);
   const locale = ref(snapshot.locale);
   const sidebarCollapsed = ref(snapshot.sidebarCollapsed);
+  const mobileSidebarOpen = ref(false);
   const activeScene = ref<AppScene>("home");
   const loginDialogOpen = ref(false);
 
@@ -43,11 +44,24 @@ export const useAppStore = defineStore("app", () => {
 
   function showScene(scene: AppScene) {
     activeScene.value = scene;
+    closeMobileSidebar();
   }
 
   function toggleSidebar() {
     sidebarCollapsed.value = !sidebarCollapsed.value;
     persist();
+  }
+
+  function toggleNavigationPanel() {
+    if (isMobileViewport()) {
+      mobileSidebarOpen.value = !mobileSidebarOpen.value;
+      return;
+    }
+    toggleSidebar();
+  }
+
+  function closeMobileSidebar() {
+    mobileSidebarOpen.value = false;
   }
 
   function openLoginDialog() {
@@ -84,6 +98,7 @@ export const useAppStore = defineStore("app", () => {
     theme,
     locale,
     sidebarCollapsed,
+    mobileSidebarOpen,
     activeScene,
     loginDialogOpen,
     setTheme,
@@ -91,6 +106,8 @@ export const useAppStore = defineStore("app", () => {
     setLocale,
     showScene,
     toggleSidebar,
+    toggleNavigationPanel,
+    closeMobileSidebar,
     openLoginDialog,
     closeLoginDialog,
     applyTheme,
@@ -107,4 +124,8 @@ function loadSnapshot() {
     locale: localStorage.getItem("locale") || "zh-CN",
     sidebarCollapsed: false,
   } as AppPrefsSnapshot["data"];
+}
+
+function isMobileViewport() {
+  return window.matchMedia("(max-width: 860px)").matches;
 }

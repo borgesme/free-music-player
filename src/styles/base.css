@@ -219,5 +219,5 @@ button { cursor: pointer; }
 :root[data-theme="light"] .fm-search-clear:hover { background: rgba(0,0,0,.12); }
 
 @media (max-width: 860px) {
-  :root { --fm-player-bar-height: 88px; }
+  :root { --fm-player-bar-height: 58px; }
 }

@@ -25,9 +25,10 @@ onMounted(() => {
 </script>
 
 <template>
-  <main class="music-app music-app--standalone" :class="{ 'has-player': player.current, 'sidebar-collapsed': app.sidebarCollapsed }">
+  <main class="music-app music-app--standalone" :class="{ 'has-player': player.current, 'sidebar-collapsed': app.sidebarCollapsed, 'mobile-sidebar-open': app.mobileSidebarOpen }">
     <div class="fm-body">
-      <SidebarNav v-if="!app.sidebarCollapsed" />
+      <button v-if="app.mobileSidebarOpen" class="fm-sidebar-overlay" type="button" aria-label="关闭侧边栏" @click="app.closeMobileSidebar" />
+      <SidebarNav v-if="!app.sidebarCollapsed || app.mobileSidebarOpen" />
       <section class="fm-main">
         <TopToolbar />
         <div class="fm-content">

@@ -312,7 +312,7 @@ onBeforeUnmount(() => {
               <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
               <circle cx="12" cy="7" r="4" />
             </svg>
-            {{ playlist.creator || playlist.uname || '热门音乐' }}
+            <span class="card-author">{{ playlist.creator || playlist.uname || '热门音乐' }}</span>
             <span class="card-count">{{ playlist.track_count || playlist.total || 0 }} 首</span>
           </div>
         </div>

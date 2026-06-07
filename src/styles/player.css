@@ -146,7 +146,7 @@
   .fm-content { padding: 16px; }
   .fm-page { width: 100%; }
   .music-carousel-viewport { width: 88vw; }
-  .pl-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .pl-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
   .hide-m, .sl-album, .sl-source { display: none; }
   .sl-header, .sl-row { grid-template-columns: 28px minmax(0, 1fr) 48px; }
   .fm-player-bar { left: 0; grid-template-columns: 1fr; height: 88px; padding: 10px 16px; }

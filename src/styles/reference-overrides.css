@@ -201,12 +201,135 @@
 .floating-lyrics .lyric-text.gradient .lyric-secondary { background-image: var(--floating-lyrics-gradient); background-clip: text; -webkit-background-clip: text; color: transparent; -webkit-text-fill-color: transparent; }
 .slide-up-enter-active, .slide-up-leave-active { transition: opacity 180ms ease, transform 180ms ease; }
 .slide-up-enter-from, .slide-up-leave-to { opacity: 0; transform: translateY(10px); }
+.fm-sidebar-overlay { display: none; }
 
 @media (max-width: 860px) {
+  .fm-sidebar-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 199;
+    display: block;
+    border: 0;
+    padding: 0;
+    background: rgba(0,0,0,.48);
+  }
+
+  .music-app.mobile-sidebar-open .fm-sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    z-index: 200;
+    width: 220px;
+    min-width: 220px;
+    height: 100dvh;
+    display: flex;
+    margin: 0;
+    padding: 8px 0 0;
+    border-radius: 0 12px 12px 0;
+    background: rgba(28,28,30,.94);
+    box-shadow: 12px 0 30px rgba(0,0,0,.30);
+    backdrop-filter: blur(18px);
+  }
+
+  .music-app.mobile-sidebar-open .fm-sidebar-item {
+    width: calc(100% - 16px);
+    min-height: 27px;
+  }
+
+  .music-app.mobile-sidebar-open .fm-sidebar-item.active {
+    color: #f5f5f7;
+    background: rgba(255,255,255,.08);
+  }
+
   .fm-lyrics-panel.floating-lyrics { left: 50%; right: auto; bottom: 116px; width: calc(100vw - 24px); }
   .floating-lyrics .lyric-primary { font-size: 18px; }
   .floating-lyrics .lyric-secondary { font-size: 13px; }
   .playlist-panel { left: 12px; right: 12px; width: auto; }
+}
+
+@media (max-width: 600px) {
+  .fm-toolbar {
+    height: 44px;
+    min-height: 44px;
+    padding: 0 12px;
+  }
+
+  .fm-toolbar-left { gap: 2px; }
+  .fm-toolbar-right { gap: 2px; }
+  .fm-toolbar-btn { width: 28px; height: 28px; border-radius: 7px; }
+  .fm-search-wrap { flex: 0 1 168px; max-width: 168px; margin-left: 4px; }
+
+  .fm-content { padding: 12px; }
+  .music-carousel {
+    margin-bottom: 10px;
+    padding: 10px 0 20px;
+    overflow: hidden;
+  }
+
+  .music-carousel-viewport {
+    width: 100%;
+    height: 180px;
+    padding-top: 6px;
+    overflow: hidden;
+  }
+
+  .music-carousel-card { width: 240px; height: 150px; }
+  .music-carousel-card.is-prev { transform: scale(.8) translate(-78%); }
+  .music-carousel-card.is-next { transform: scale(.8) translate(78%); }
+  .music-carousel-card.is-far-prev { transform: scale(.7) translate(-150%); }
+  .music-carousel-card.is-far-next { transform: scale(.7) translate(150%); }
+  .music-carousel-card.is-hidden { transform: scale(.55) translate(210%); }
+  .carousel-card-title { font-size: 15px; }
+  .carousel-card-sub { font-size: 10px; }
+  .carousel-card-user { top: -86px; max-width: 106px; font-size: 11px; }
+  .carousel-user-avatar { width: 26px; height: 26px; }
+  .carousel-user-name,
+  .carousel-user-bio { max-width: 78px; font-size: 11px; }
+  .carousel-dots { margin-top: 12px; }
+
+  .tag-bar,
+  .sub-tag-bar { gap: 6px; margin-bottom: 12px; }
+  .tag-btn { min-height: 28px; padding: 5px 12px; }
+
+  .pl-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .playlist-card { border-radius: 12px; }
+  .card-meta {
+    height: 71px;
+    overflow: hidden;
+    padding: 10px 10px 12px;
+  }
+  .card-title {
+    margin-bottom: 7px;
+    font-size: 14px;
+    line-height: 18px;
+  }
+  .card-info {
+    display: grid;
+    grid-template-columns: 12px minmax(0, 1fr) 32px;
+    align-items: start;
+    gap: 5px;
+    font-size: 11px;
+    line-height: 1.25;
+  }
+  .card-info svg { margin-top: 1px; }
+  .card-author {
+    white-space: normal;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+  .card-count {
+    max-width: 32px;
+    margin-left: 0;
+    text-align: right;
+    white-space: normal;
+    line-height: 1.15;
+  }
 }
 
 .fm-settings-page { width: min(700px, calc(100vw - 280px)); height: 100%; display: flex; flex-direction: column; margin: 0 auto; padding: 0 0 24px; color: var(--fm-text-primary); }
@@ -398,3 +521,245 @@
 :root[data-theme="light"] .login-input-row { border-color: rgba(0,0,0,.06); }
 :root[data-theme="light"] .dialog-close,
 :root[data-theme="light"] .login-tabs { background: rgba(0,0,0,.06); }
+
+@media (max-width: 600px) {
+  .fm-settings-page { width: 100%; padding: 0 12px; }
+  .fm-settings-header,
+  .fm-settings-nav { margin-bottom: 12px; }
+  .fm-settings-nav { padding: 3px; }
+  .fm-nav-item { padding: 5px 10px; }
+  .fm-section { padding: 12px; }
+  .fm-lyrics-color-grid { gap: 7px; }
+}
+
+@media (max-width: 600px) {
+  .login-overlay {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px;
+    background: rgba(0,0,0,.34);
+  }
+
+  .login-dialog {
+    width: min(362px, calc(100vw - 28px));
+    max-height: calc(100dvh - 28px);
+    border-radius: 18px;
+    background: rgba(28,28,30,.984);
+    overflow: hidden auto;
+  }
+
+  .dialog-header {
+    position: relative;
+    min-height: 103px;
+    display: block;
+    padding: 26px 56px 20px 22px;
+  }
+
+  .dialog-header h2 {
+    margin-bottom: 8px;
+    font-size: 25px;
+    line-height: 1.12;
+  }
+
+  .dialog-close {
+    position: absolute;
+    right: 18px;
+    top: 17px;
+    width: 34px;
+    height: 34px;
+    background: rgba(255,255,255,.12);
+  }
+
+  .login-body {
+    padding: 17px 22px 20px;
+  }
+
+  .login-tabs {
+    width: 236px;
+    max-width: 100%;
+    margin-bottom: 18px;
+  }
+
+  .login-button {
+    height: 44px;
+  }
+
+  .login-footer {
+    min-height: 54px;
+  }
+}
+
+@media (max-width: 600px) {
+  .fm-player-bar {
+    height: 58px;
+    align-items: center;
+    gap: 0;
+    padding: 0 12px;
+  }
+
+  .fm-player-progress {
+    height: 6px;
+  }
+
+  .fm-player-progress .music-progress-bar {
+    height: 3px;
+  }
+
+  .fm-player-song {
+    flex: 0 1 112px;
+    min-width: 0;
+    display: flex;
+    gap: 8px;
+  }
+
+  .fm-player-cover {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+  }
+
+  .fm-player-cover::after,
+  .player-cover-expand {
+    display: none;
+  }
+
+  .fm-player-info {
+    min-width: 0;
+    align-self: center;
+  }
+
+  .fm-player-info strong {
+    font-size: 13px;
+    line-height: 16px;
+  }
+
+  .fm-player-info small,
+  .music-time-label,
+  .fm-lyric-btn,
+  .vol-wrap {
+    display: none;
+  }
+
+  .fm-player-center {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 120px;
+    flex: 0 0 120px;
+    transform: translate(-50%, -50%);
+  }
+
+  .fm-player-controls {
+    width: 120px;
+    justify-content: center;
+    gap: 5px;
+  }
+
+  .music-btn {
+    width: 34px;
+    height: 34px;
+  }
+
+  .music-btn-play {
+    width: 42px;
+    height: 42px;
+  }
+
+  .fm-player-actions {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    width: 110px;
+    flex: 0 0 110px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 4px;
+    transform: translateY(-50%);
+  }
+
+  .fm-player-actions .ctrl-btn,
+  .fm-player-actions .music-btn {
+    width: 34px;
+    height: 34px;
+    flex: 0 0 34px;
+  }
+
+  .fm-player-actions .quality-btn {
+    min-width: 34px;
+    border-radius: 50%;
+    padding: 0;
+    font-size: 10px;
+  }
+
+  .fm-player-actions .quality-btn.active {
+    color: #f5f5f7;
+    background: transparent;
+  }
+
+  .playlist-badge {
+    top: -4px;
+    right: -6px;
+  }
+
+  .playlist-panel {
+    bottom: 66px;
+  }
+}
+
+@media (max-width: 370px) {
+  .fm-player-bar {
+    padding: 0 8px;
+  }
+
+  .fm-player-song {
+    flex-basis: 100px;
+  }
+
+  .fm-player-cover {
+    width: 36px;
+    height: 36px;
+  }
+
+  .fm-player-info strong {
+    font-size: 12px;
+  }
+
+  .fm-player-center {
+    width: 112px;
+    flex-basis: 112px;
+  }
+
+  .fm-player-controls {
+    width: 112px;
+    gap: 3px;
+  }
+
+  .music-btn,
+  .fm-player-actions .ctrl-btn,
+  .fm-player-actions .music-btn {
+    width: 32px;
+    height: 32px;
+    flex-basis: 32px;
+  }
+
+  .music-btn-play {
+    width: 40px;
+    height: 40px;
+  }
+
+  .fm-player-actions {
+    right: 8px;
+    width: 102px;
+    flex-basis: 102px;
+    gap: 3px;
+  }
+
+  .fm-player-actions .quality-btn {
+    min-width: 32px;
+  }
+
+  .fm-lyrics-color-grid {
+    gap: 5px;
+  }
+}

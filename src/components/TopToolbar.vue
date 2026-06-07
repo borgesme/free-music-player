@@ -10,6 +10,10 @@ const catalog = useCatalogStore();
 const library = useLibraryStore();
 const focused = ref(false);
 const dropdownOpen = computed(() => focused.value);
+const sidebarToggleActive = computed(() => {
+  const isMobile = window.matchMedia("(max-width: 860px)").matches;
+  return isMobile ? app.mobileSidebarOpen : app.sidebarCollapsed;
+});
 
 function submit() {
   focused.value = false;
@@ -33,10 +37,10 @@ function searchKeyword(keyword: string) {
     <div class="fm-toolbar-left">
       <button
         class="fm-toolbar-btn fm-sidebar-toggle"
-        :class="{ 'fm-toolbar-btn--active': app.sidebarCollapsed }"
+        :class="{ 'fm-toolbar-btn--active': sidebarToggleActive }"
         type="button"
         aria-label="侧边栏"
-        @click="app.toggleSidebar"
+        @click="app.toggleNavigationPanel"
       >
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <rect x="3" y="3" width="18" height="18" rx="2" />

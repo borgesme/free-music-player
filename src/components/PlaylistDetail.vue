@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { Download, Heart, Pause, Play, Plus } from "lucide-vue-next";
+import { Download, Heart, MoreHorizontal, Pause, Play, Plus, X } from "lucide-vue-next";
+import { ref } from "vue";
 import { formatDuration } from "@/api/normalizers";
 import { useCatalogStore } from "@/stores/catalog";
 import { useLibraryStore } from "@/stores/library";
@@ -9,6 +10,7 @@ import type { Song } from "@/types/music";
 const catalog = useCatalogStore();
 const library = useLibraryStore();
 const player = usePlayerStore();
+const mobileActionSong = ref<Song | null>(null);
 
 function playAll() {
   if (catalog.playlistSongs[0]) void player.playSong(catalog.playlistSongs[0], catalog.playlistSongs);
@@ -21,6 +23,20 @@ function playSong(song: Song) {
 function toggleFavorite(event: MouseEvent, song: Song) {
   event.stopPropagation();
   library.toggleFavoriteSong(song);
+}
+
+function openMobileActions(event: MouseEvent, song: Song) {
+  event.stopPropagation();
+  mobileActionSong.value = song;
+}
+
+function closeMobileActions() {
+  mobileActionSong.value = null;
+}
+
+function toggleMobileFavorite() {
+  if (!mobileActionSong.value) return;
+  library.toggleFavoriteSong(mobileActionSong.value);
 }
 </script>
 
@@ -69,10 +85,42 @@ function toggleFavorite(event: MouseEvent, song: Song) {
             </button>
           </span>
         </span>
+        <button class="sl-mobile-action-trigger" type="button" aria-label="更多操作" @click="openMobileActions($event, song)">
+          <MoreHorizontal :size="18" />
+        </button>
       </div>
     </div>
 
     <p v-if="catalog.loading" class="search-loading">正在加载歌单...</p>
     <p v-if="catalog.error" class="fm-error">{{ catalog.error }}</p>
+
+    <Teleport to="body">
+      <div v-if="mobileActionSong" class="song-action-overlay" @click="closeMobileActions">
+        <section class="song-action-sheet" role="dialog" aria-modal="true" aria-label="歌曲操作" @click.stop>
+          <header class="song-action-head">
+            <span class="song-action-cover"><img v-if="mobileActionSong.cover" :src="mobileActionSong.cover" :alt="mobileActionSong.name" /></span>
+            <span class="song-action-info">
+              <strong>{{ mobileActionSong.name }}</strong>
+              <small>{{ mobileActionSong.artist }} 路 {{ mobileActionSong.album }}</small>
+            </span>
+            <button class="song-action-close" type="button" aria-label="关闭" @click="closeMobileActions"><X :size="18" /></button>
+          </header>
+          <div class="song-action-list">
+            <button class="song-action-item" :class="{ active: library.isFavoriteSong(mobileActionSong) }" type="button" @click="toggleMobileFavorite">
+              <Heart :size="18" :fill="library.isFavoriteSong(mobileActionSong) ? 'currentColor' : 'none'" />
+              <span>{{ library.isFavoriteSong(mobileActionSong) ? '取消收藏' : '收藏' }}</span>
+            </button>
+            <a class="song-action-item" :href="player.downloadUrl(mobileActionSong)" target="_blank" rel="noreferrer" @click="closeMobileActions">
+              <Download :size="18" />
+              <span>下载</span>
+            </a>
+            <button class="song-action-item" type="button" @click="closeMobileActions">
+              <Plus :size="18" />
+              <span>添加到歌单</span>
+            </button>
+          </div>
+        </section>
+      </div>
+    </Teleport>
   </div>
 </template>
